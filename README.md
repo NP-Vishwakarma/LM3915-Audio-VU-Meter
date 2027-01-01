@@ -84,12 +84,12 @@ The circuit was developed into a dedicated PCB layout, with corresponding 3D vis
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="Images/front.png" width="100%" alt="PCB Top View">
+      <img src="Images/front.png" width="75%" alt="PCB Top View">
       <br>
       <strong><em>Front Copper / Silkscreen</em>
     </td>
     <td align="center" width="50%">
-      <img src="Images/bottom.png" width="100%" alt="PCB Bottom View">
+      <img src="Images/bottom.png" width="75%" alt="PCB Bottom View">
       <br>
       <strong><em>Bottom Copper Layer</em>
     </td>
