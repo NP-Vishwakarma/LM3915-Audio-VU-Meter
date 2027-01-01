@@ -109,6 +109,11 @@ The original amplifier did not include a visual audio level indicator. This DIY 
 The circuit provides a visual indication of changing audio signal levels through a 10-LED display.
 
 
+### 3D Video Preview
+
+- [Download / View 3D PCB Video (MP4)](Images/your-video-name.mp4)
+
+
 ## 📁 Project Structure
 
 ```text
